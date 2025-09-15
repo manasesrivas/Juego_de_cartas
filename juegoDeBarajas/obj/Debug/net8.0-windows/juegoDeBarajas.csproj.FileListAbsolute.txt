@@ -1,0 +1,17 @@
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\bin\Debug\net8.0-windows\juegoDeBarajas.exe
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\bin\Debug\net8.0-windows\juegoDeBarajas.deps.json
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\bin\Debug\net8.0-windows\juegoDeBarajas.runtimeconfig.json
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\bin\Debug\net8.0-windows\juegoDeBarajas.dll
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\bin\Debug\net8.0-windows\juegoDeBarajas.pdb
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.csproj.GenerateResource.cache
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.AssemblyInfoInputs.cache
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.AssemblyInfo.cs
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.csproj.CoreCompileInputs.cache
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.dll
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\refint\juegoDeBarajas.dll
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.pdb
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.genruntimeconfig.cache
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\ref\juegoDeBarajas.dll
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.Properties.Resources.resources
+C:\Users\Judith\source\repos\juegoDeBarajas\juegoDeBarajas\obj\Debug\net8.0-windows\juegoDeBarajas.JuegoDeBaraja.resources
